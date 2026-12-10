@@ -13,6 +13,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'barrierlab-agent-plugin',
+      casoon: { path: '/barrierefreiheit/', label: 'Barrierefreiheit' },
       description:
         'A Claude Code plugin that audits a page with the barrierlab rule set and reports what failed, what needs review and what was not checked.',
       tagline: 'Accessibility audits for coding agents',
